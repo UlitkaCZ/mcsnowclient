@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "snowclient",
+  "version": "${version}",
+  "name": "SnowClient",
+  "description": "Modern client-side utility client: FPS boost, customizable HUD, keystrokes, CPS counter, client-side Snow Mode and a Mod Menu (Right Shift).",
+  "authors": ["UlitkaCZ"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/snowclient/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["cz.ulitka.snowclient.SnowClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
